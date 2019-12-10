@@ -1,6 +1,6 @@
 # **AVP Group Blog**
 
-14 Nov 2019
+_14th Nov 2019_
 
 Initial Idea Presentation above.
 
