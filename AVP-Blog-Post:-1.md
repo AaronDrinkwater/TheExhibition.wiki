@@ -1,5 +1,7 @@
 # **AVP Group Blog**
 
+14 Nov 2019
+
 Initial Idea Presentation above.
 
 Feedback given to narrow down the idea.                                                                                    The idea of how the interaction within our game will work.
